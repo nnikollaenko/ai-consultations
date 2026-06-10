@@ -3,7 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI-звіти зустрічей — Єлизавета Ніколаєнко</title>
+    <title>ШІ-звіти зустрічей під ключ — Єлизавета Ніколаєнко · Nikel Digital Studio</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Персональний ШІ-асистент для зустрічей: записує, аналізує транскрипцію і автоматично кладе структурований звіт у вашу базу знань. Налаштування під ключ за $180. Єлизавета Ніколаєнко, Nikel Digital Studio.">
+    <meta name="keywords" content="ШІ звіти зустрічей, автоматизація зустрічей, AI асистент, налаштування Notion, діджитал послуги, Nikel Digital Studio">
+    <meta name="author" content="Єлизавета Ніколаєнко">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nnikollaenko.github.io/ai-consultations/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nnikollaenko.github.io/ai-consultations/">
+    <meta property="og:title" content="ШІ-асистент для зустрічей — налаштування під ключ за $180">
+    <meta property="og:description" content="Записує кожну зустріч, аналізує і автоматично кладе звіт у потрібне місце. Без вихідних. Без зарплати. Налаштування за 5–7 днів.">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Nikel Digital Studio">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ШІ-асистент для зустрічей — налаштування під ключ за $180">
+    <meta name="twitter:description" content="Записує кожну зустріч, аналізує і автоматично кладе звіт у потрібне місце. Без вихідних. Без зарплати.">
+    <meta name="twitter:creator" content="@nnikollaenko">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -792,8 +814,48 @@
             .pain-grid, .benefits-grid, .meetings-grid { grid-template-columns: 1fr; }
             .price-card { grid-template-columns: 1fr; gap: 40px; padding: 36px 28px; }
             .hero { min-height: 100svh; padding: 48px 0; }
-            .timeline { flex-direction: column; gap: 28px; padding: 28px; }
+            .timeline {
+                flex-direction: column;
+                gap: 0;
+                padding: 20px 24px;
+            }
             .timeline::before { display: none; }
+            .tl-item {
+                display: grid;
+                grid-template-columns: 28px 1fr;
+                grid-template-rows: auto auto;
+                column-gap: 16px;
+                row-gap: 2px;
+                align-items: start;
+                padding-bottom: 20px;
+                position: relative;
+            }
+            .tl-item:last-child { padding-bottom: 0; }
+            .tl-dot {
+                grid-column: 1;
+                grid-row: 1 / 3;
+                align-self: start;
+            }
+            .tl-val {
+                grid-column: 2;
+                grid-row: 1;
+                text-align: left;
+                padding-top: 5px;
+            }
+            .tl-label {
+                grid-column: 2;
+                grid-row: 2;
+                text-align: left;
+            }
+            .tl-item:not(:last-child)::after {
+                content: '';
+                position: absolute;
+                left: 13px;
+                top: 28px;
+                height: 20px;
+                width: 1px;
+                background: rgba(0,0,0,0.13);
+            }
             .hero-stats { gap: 24px; flex-wrap: wrap; }
         }
     </style>
